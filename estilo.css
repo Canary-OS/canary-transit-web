@@ -1,0 +1,83 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#04122E;color:#F4F7FF;font-family:-apple-system,system-ui,'Segoe UI',Roboto,sans-serif;
+ padding:env(safe-area-inset-top) 14px 110px;max-width:640px;margin-inline:auto}
+header{display:flex;align-items:center;gap:10px;padding:14px 2px 4px}
+header img{height:52px;width:auto}
+.beta{background:#FFD400;color:#04122E;font-weight:800;border-radius:8px;padding:3px 9px;font-size:13px}
+#instalar{background:#0A1E42;border:1px solid #FFD400;border-radius:14px;padding:12px 14px;margin:10px 0;font-size:16px;line-height:1.45}
+h1{font-size:26px;margin:10px 2px 6px}
+h2{font-size:19px;margin:20px 2px 8px}h3{font-size:17px;margin:18px 2px 8px}h4{margin:14px 2px 6px;font-size:16px}
+.nota{color:#9DB4D8;line-height:1.5;font-size:15px}
+.buscador input{width:100%;font-size:18px;padding:15px 16px;border-radius:16px;border:2px solid #1B3A6B;
+ background:#0A1E42;color:#F4F7FF;outline:none}
+.buscador input:focus{border-color:#FFD400}
+.tarjeta{display:block;width:100%;text-align:left;background:#0A1E42;border:1px solid #1B3A6B;color:#F4F7FF;
+ border-radius:16px;padding:14px 16px;margin:8px 0;font-size:17px;cursor:pointer}
+.tarjeta:active{border-color:#FFD400}
+.t-nombre{font-weight:700;display:block}
+.t-detalle{color:#9DB4D8;font-size:15px;display:block;margin-top:4px;line-height:1.4}
+.estrella{color:#FFD400}
+.btn{display:block;width:100%;background:#0A1E42;border:2px solid #1B3A6B;color:#F4F7FF;font-size:17px;
+ font-weight:700;border-radius:16px;padding:15px;margin:12px 0;cursor:pointer}
+.btn.amarillo{background:#FFD400;color:#04122E;border-color:#FFD400}
+.volver{background:none;border:none;color:#FFD400;font-size:17px;font-weight:700;padding:8px 2px;cursor:pointer}
+.ficha-cab{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fav{background:none;border:none;color:#FFD400;font-size:34px;cursor:pointer;padding:4px 8px}
+.chip{display:inline-block;min-width:44px;text-align:center;color:#04122E;font-weight:800;
+ border-radius:9px;padding:3px 9px;font-size:16px;vertical-align:middle}
+.salida{display:flex;align-items:center;gap:10px;background:#0A1E42;border:1px solid #1B3A6B;
+ border-radius:14px;padding:12px 14px;margin:7px 0;font-size:16px}
+.s-dest{flex:1}.s-hora{font-weight:800;font-size:19px}.s-espera{color:#FFD400;font-weight:700;white-space:nowrap}
+.horas{display:flex;flex-wrap:wrap;gap:8px}
+.hora{background:#0A1E42;border:1px solid #1B3A6B;color:#F4F7FF;border-radius:12px;
+ padding:11px 13px;font-size:17px;font-weight:700;cursor:pointer;min-width:76px}
+.hora small{display:block;color:#FFD400;font-size:12px;margin-top:2px}
+.hora.pasada{opacity:.38}
+.hora.marcada{border:3px solid #FFD400;background:#3A3205;color:#FFD400}
+.panel{background:#0A1E42;border:2px solid #FFD400;border-radius:18px;padding:16px;margin:12px 0}
+.chips{display:flex;gap:8px;margin:10px 0}
+.chip-min{flex:1;background:#04122E;border:2px solid #1B3A6B;color:#F4F7FF;border-radius:12px;
+ padding:12px 4px;font-size:16px;font-weight:700;cursor:pointer}
+.chip-min.sel{background:#FFD400;color:#04122E;border-color:#FFD400}
+.franjas{display:flex;flex-wrap:wrap;gap:8px}
+.franja{background:#0A1E42;border:1px solid #1B3A6B;border-radius:12px;padding:10px 12px;font-size:15px}
+.franja b{display:block;color:#7FC4E8;margin-top:3px}
+.franja.activa{border-color:#7FC4E8}
+.aviso{cursor:default}
+.cancelar{background:none;border:2px solid #E63312;color:#FF8A75;border-radius:11px;
+ padding:9px 14px;font-size:15px;font-weight:700;margin-top:10px;cursor:pointer}
+#mapa{position:relative;height:62vh;border-radius:18px;overflow:hidden;border:1px solid #1B3A6B;touch-action:none}
+#lienzo{width:100%;height:100%;display:block}
+.mapa-btns{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:8px}
+.mapa-btns button{width:46px;height:46px;border-radius:13px;border:1px solid #1B3A6B;
+ background:rgba(4,18,46,.92);color:#FFD400;font-size:22px;font-weight:800;cursor:pointer}
+.atrib{position:absolute;left:8px;bottom:6px;background:rgba(4,18,46,.75);color:#C9D8F2;
+ font-size:11px;padding:2px 7px;border-radius:7px}
+.pin-card{position:absolute;left:10px;right:10px;bottom:26px;background:#0A1E42;
+ border:2px solid #FFD400;border-radius:16px;padding:12px 14px;font-size:17px}
+.pin-card .fav{float:right;font-size:26px}
+.pin-card .btn{margin:10px 0 2px;padding:12px}
+footer{color:#9DB4D8;font-size:13px;line-height:1.55;margin:26px 2px 0}
+#nav{position:fixed;left:0;right:0;bottom:0;background:rgba(4,18,46,.97);border-top:1px solid #1B3A6B;
+ display:flex;padding-bottom:env(safe-area-inset-bottom);z-index:10}
+#nav button{flex:1;background:none;border:none;color:#9DB4D8;font-size:21px;padding:7px 0 7px;cursor:pointer;min-width:0}
+#nav button i{font-style:normal;display:inline-block;padding:2px 14px;border-radius:999px;line-height:1.25}
+#nav button span{display:block;font-size:12px;font-weight:700;margin-top:2px;white-space:nowrap}
+#nav button.sel{color:#FFD400}
+#nav button.sel i{background:#FFD400}
+
+.buscador-falso{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#0A1E42;
+ border:1px solid #1B3A6B;color:#9DB4D8;border-radius:18px;padding:8px 8px 8px 16px;font-size:16px;cursor:pointer;margin:6px 0}
+.buscador-falso .lupa{color:#FFD400;font-size:20px}
+.buscador-falso .texto{flex:1}
+.buscador-falso .filtros{background:#FFD400;color:#04122E;border-radius:14px;width:44px;height:44px;
+ display:flex;align-items:center;justify-content:center;font-size:20px}
+.cabecera-seccion{display:flex;align-items:center;justify-content:space-between;width:100%;background:none;
+ border:none;color:#F4F7FF;font-size:19px;font-weight:800;padding:14px 2px 4px;cursor:pointer;text-align:left}
+.cabecera-seccion .ver{color:#FFD400;font-size:22px}
+.linea-exacta{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#FFD400;
+ color:#04122E;border:none;border-radius:18px;padding:18px;margin:10px 0;cursor:pointer}
+.linea-exacta .icono{font-size:30px}
+.linea-exacta b{font-size:20px;display:block}
+.linea-exacta small{font-size:14px;display:block;margin-top:2px}
+.linea-exacta .flecha{margin-left:auto;font-size:26px;font-weight:800}

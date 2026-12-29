@@ -1,0 +1,19 @@
+{
+ "name": "Canary Transit",
+ "short_name": "Canary Transit",
+ "description": "Guaguas y tranvía de Tenerife: horarios programados oficiales de TITSA y Metropolitano de Tenerife.",
+ "lang": "es",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#04122E",
+ "theme_color": "#04122E",
+ "icons": [
+  {
+   "src": "iconos/icono.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
